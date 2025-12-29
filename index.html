@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoPulse Vlogs | Cars, Reviews & Auto Stories</title>
+  <meta name="description" content="AutoPulse Vlogs – Honest car reviews, auto news, road tests, and ownership experiences." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Poppins', sans-serif; background: #0f0f0f; color: #ffffff; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      background: linear-gradient(135deg, #ff0000, #b30000);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; font-weight: 700; }
+    header p { margin-top: 10px; font-size: 1.1rem; opacity: 0.9; }
+    header .cta {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 30px;
+      background: #ffffff;
+      color: #000000;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+    header .cta:hover { background: #e6e6e6; }
+
+    section { padding: 70px 20px; max-width: 1200px; margin: auto; }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+    .about h2 { font-size: 2.2rem; margin-bottom: 15px; }
+    .about p { opacity: 0.85; }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+    .card {
+      background: #1a1a1a;
+      border-radius: 16px;
+      padding: 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    }
+    .card h3 { margin-bottom: 10px; }
+    .card p { font-size: 0.95rem; opacity: 0.85; }
+
+    .subscribe {
+      background: linear-gradient(135deg, #1f1f1f, #000000);
+      text-align: center;
+      border-radius: 24px;
+      padding: 60px 20px;
+    }
+    .subscribe h2 { font-size: 2.2rem; margin-bottom: 15px; }
+    .subscribe p { margin-bottom: 25px; opacity: 0.9; }
+    .subscribe a {
+      background: #ff0000;
+      color: #ffffff;
+      padding: 14px 36px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+    .subscribe a:hover { background: #cc0000; }
+
+    footer {
+      background: #000000;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AutoPulse Vlogs</h1>
+    <p>Reviews • Road Tests • Ownership • Auto Stories</p>
+    <a class="cta" href="https://www.youtube.com/@autopulsevlogs" target="_blank">Visit YouTube Channel</a>
+  </header>
+
+  <section class="about">
+    <div>
+      <h2>About AutoPulse Vlogs</h2>
+      <p>
+        AutoPulse Vlogs is all about honest car reviews, detailed walkarounds,
+        ownership experiences, and real-world driving impressions. If you love
+        cars, bikes, and everything automotive — you’re in the right place.
+      </p>
+    </div>
+    <div>
+      <h2>What You’ll Find Here</h2>
+      <p>
+        From new car launches to long-term ownership reviews, highway drives,
+        and practical buying advice — AutoPulse Vlogs brings you content that
+        actually helps you make decisions.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="text-align:center; font-size:2.3rem;">Channel Content</h2>
+    <div class="content-grid">
+      <div class="card">
+        <h3>Car Reviews</h3>
+        <p>Detailed reviews covering performance, comfort, mileage, and value.</p>
+      </div>
+      <div class="card">
+        <h3>Ownership Experience</h3>
+        <p>Real-life pros & cons after driving cars in daily conditions.</p>
+      </div>
+      <div class="card">
+        <h3>Road Tests</h3>
+        <p>Highway, city, and long-drive impressions you can trust.</p>
+      </div>
+      <div class="card">
+        <h3>Auto News</h3>
+        <p>Latest launches, updates, and automotive trends.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe">
+    <h2>Subscribe & Join the AutoPulse Family</h2>
+    <p>New videos every week. Honest opinions. No nonsense.</p>
+    <a href="https://www.youtube.com/@autopulsevlogs" target="_blank">Subscribe on YouTube</a>
+  </section>
+
+  <footer>
+    © 2025 AutoPulse Vlogs | All Rights Reserved
+  </footer>
+
+</body>
+</html>
